@@ -7,6 +7,7 @@
 img{
     max-width: 100%;
 }
+/* header section*/
 header{
     background-color: rgb(248, 234, 210);
 }
@@ -28,6 +29,7 @@ header{
 .maruf span{
     color:rgb(218, 142, 0); ;
 }
+
 .li li{
     margin: 0;
     padding: 0;
@@ -45,7 +47,8 @@ header{
 .btn{
     color: black;
     font-weight: bold;
-    margin: 10px 0px;
+    font-size: 20px;
+    margin: 10px 0;
     padding: 15px 20px;
     border: none;
     border-radius: 10px;
@@ -81,6 +84,7 @@ header{
 button{
     color: black;
     font-weight: bold;
+    font-size: 20px;
     margin: 10px 0;
     padding: 15px 20px;
     border:2px solid orange;
@@ -88,8 +92,9 @@ button{
     cursor: pointer;
 }
 
-.img{
+.img img{
     unicode-bidi: isolate;
+    max-width: 100%;
 }
 
 /*About info*/
@@ -181,4 +186,62 @@ button{
 }
 .resume hr{
     margin-top: 10px;
+}
+.cv{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+/*footer section*/
+.footer{
+    background-color:rgb(248, 234, 210) ;
+    margin-top: 40px;
+
+}
+.footer-parent{
+    /*
+    display: flex;
+    justify-content: space-between;
+    align-items: center;*/
+    display: grid;
+    grid-template-columns:repeat(2, 1fr);
+
+    max-width: 1400px;
+    margin:auto;
+}
+.child{
+    margin: 20px 0;
+}
+.child h2{
+    margin: 10px 0;
+}
+.icon{
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+.icon img{
+    width: 30px;
+}
+input{
+    width: 80%;
+    display: block;
+    margin: 20px 0;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+input:hover{
+    box-shadow: 1px 1px 10px orange;
+} 
+textarea{
+    width: 80%;
+    display: block;
+    margin: 20px 0;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
 }
